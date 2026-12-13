@@ -112,15 +112,13 @@ Sole engineer of the company's new business management platform, and the one who
 - **Bronze Medal**, World Invention Competition & Exhibition (WICE) 2026, Bangladesh National Round, IT & Robotics segment, May 2026, for [SmartClass AI](https://github.com/md8-habibullah/smartclass-ai).
 - **Assistant Robotics Secretary** (volunteer), NUB Computer Club, Jul 2025 – Oct 2026. Robotics and software R&D, workshops and competitions, and mentoring for junior members.
 
-## Guides and lists
+## Guides
 
 <!-- SYNC:TOPREPOS:START -->
 | Repository | Stars | What it is |
 | :--- | :---: | :--- |
 | [top-github-repos-list](https://github.com/md8-habibullah/top-github-repos-list) | ![Stars](https://img.shields.io/github/stars/md8-habibullah/top-github-repos-list?style=flat-square&label=stars&color=4d4dff) | A curated list of top open-source GitHub repositories by category |
 | [GPG-keys-with-GitHub](https://github.com/md8-habibullah/GPG-keys-with-GitHub) | ![Stars](https://img.shields.io/github/stars/md8-habibullah/GPG-keys-with-GitHub?style=flat-square&label=stars&color=4d4dff) | Step-by-step guide to GPG keys, signed commits and the Verified badge |
-| [awesome-senior-engineer-resources](https://github.com/md8-habibullah/awesome-senior-engineer-resources) | ![Stars](https://img.shields.io/github/stars/md8-habibullah/awesome-senior-engineer-resources?style=flat-square&label=stars&color=4d4dff) | 300+ advanced open-source repos for senior and staff engineers |
-| [awesome-learn-to-code](https://github.com/md8-habibullah/awesome-learn-to-code) | ![Stars](https://img.shields.io/github/stars/md8-habibullah/awesome-learn-to-code?style=flat-square&label=stars&color=4d4dff) | 157 beginner-friendly open-source repos to learn to code |
 <!-- SYNC:TOPREPOS:END -->
 
 ## Writing
@@ -133,12 +131,6 @@ Sole engineer of the company's new business management platform, and the one who
 
 More on [Dev.to](https://dev.to/md8_habibullah) and [Medium](https://medium.com/@md8.habibullah).
 <!-- SYNC:ARTICLES:END -->
-
-## Free tools I host
-
-<!-- SYNC:KITS:START -->
-[Prayer times](https://habibullah.dev/kits/prayer) · [System info](https://habibullah.dev/kits/system) · [IP subnet](https://habibullah.dev/kits/subnet) · [QR code](https://habibullah.dev/kits/qrcode) · [Password generator](https://habibullah.dev/kits/password) · [Randomizer](https://habibullah.dev/kits/picker) · [Currency converter](https://habibullah.dev/kits/currency) · [Age calculator](https://habibullah.dev/kits/age)
-<!-- SYNC:KITS:END -->
 
 ## Let's talk
 
